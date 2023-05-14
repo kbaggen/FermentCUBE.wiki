@@ -1,4 +1,4 @@
-To come
+To come version 1.5.0
 
 
 For Blops pr min detection (BPM) you can use LM393 Sound sensor as below to get insight on the activity of yor yeast/fermentation. This fits perfectly into a S-airlock "head", and by adding a smal water ballon for moisture protection it give a pefect fit, and detects the sound when CO2 is released. To get best sound a small hole needs to be drilled into the S-airlock to equalize pressure.
