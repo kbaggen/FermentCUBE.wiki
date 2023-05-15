@@ -9,10 +9,10 @@ Likkely working (from specification/API):
 Sonoff Mini, Sonof RFR3, and various Tasmota plugs.
 
 You can test a Plug by follwing commands:
-Tasmota on --> http://192.168.1.xxx/cm?cmnd=Power%20on
-Tasmota off --> http://192.168.1.xxx/cm?cmnd=Power%20off
-Shelly on --> http://192.168.1.xxx/relay/0?turn=on
-Shelly off --> http://192.168.1.xxx/relay/0?turn=off
+* Tasmota on --> http://192.168.1.xxx/cm?cmnd=Power%20on
+* Tasmota off --> http://192.168.1.xxx/cm?cmnd=Power%20off
+* Shelly on --> http://192.168.1.xxx/relay/0?turn=on
+* Shelly off --> http://192.168.1.xxx/relay/0?turn=off
 
 Sonoff need a json body, and hence, would need to be tested from Postman or similarly.
 
