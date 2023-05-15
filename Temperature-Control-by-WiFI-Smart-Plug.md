@@ -33,7 +33,7 @@ As soon as you have turn Temperature control on, you should be able to set the s
 
 2). When you able to control a lightbulb etc in Shelly App, then find the local IP address.
 
-3). Enter IP address in iBLOPPER CLOUD.
+3). Enter IP address in SPINDELMATE CLOUD.
 
 For more info -> https://kb.shelly.cloud/knowledge-base/shelly-plug-s
 
@@ -58,7 +58,7 @@ Wow, The device is under your control now!
 
 5). Find the IP adress in ruther table or by using “Advance IP scanner.
 
-6). Enter this IP in iBLOPPER CLOUD under advance settings.
+6). Enter this IP in SPINDELMATE CLOUD under advance settings.
 
 Please notice, after entering DIY mode you cannot acces the plug by Ewelink (Sonoff) App anymore.
 
