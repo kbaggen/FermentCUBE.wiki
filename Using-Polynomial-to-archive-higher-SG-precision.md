@@ -8,7 +8,7 @@ In above (picture) dataset of measured hydrometer samplings vs. RAPT Pill report
 
 When entering this polynomial in iBLOPPER CLOUD (max. 200 ciffers) it should be entered as follows:
 
-225.59*sg*sg*sg – 691.88*sg*sg + 708.17*sg – 240.88
+225.59 * sg  * sg  * sg – 691.88*sg*sg + 708.17*sg – 240.88
 
 The exceel file to do this can be downloaded her:
 
