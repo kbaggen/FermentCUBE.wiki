@@ -5,8 +5,8 @@ You can send the iSPINDEL wifi signal over local network till the local ardress 
 2). The iSPINDEL should send over local internet till the local ip of SPINDEMATE, eg. 192.168.1.80 in below example (see in router, or use serial output of Brewflasher, Arduino IDE or Esphome-flasher as SPINDELMATE logger do state the local IP during startup).
 
 3). The iSPINDEL should send by HTTP at port 80 and use “/” as patch. Please, Notice “Unit of temperature” must be “CELSIUS” too.
+![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/89dd8a4e-a3fc-4a46-a275-1031c5b1868a)
 
-![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/5977720e-df71-4425-b0fd-92da4af88343)
 
 
 
