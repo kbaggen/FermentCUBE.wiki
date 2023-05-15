@@ -2,13 +2,13 @@ SPINDELMATE and SPINDELMATE CLOUD can control Wifi SMart Plug for temperature co
 
 These plug needs to be on same local network as the SPINDELMATE and hence, the logger will trigger the target plug by the following http command on the local network by pointing at the plugs local IP adress.
 
-Currentlæy tested:
+Currently tested:
 Sonoff Basic R3, Shelly PLUG S (@admin), Shelly PLUS PLUG US and TASMOTA Martin Jerry Mini Smart Plug (@Frank Nobrega), Shelly 1, Shelly 1 PM, Shelly PRO 1, Shelly PRO 1 PM (@Per F. Sørensen).
 
-Likkely working (from specification/API):
+Likely working (from specification/API):
 Sonoff Mini, Sonof RFR3, and various Tasmota plugs.
 
-You can test a Plug by follwing commands:
+You can test a Plug by following commands:
 * Tasmota on --> http://192.168.1.xxx/cm?cmnd=Power%20on
 * Tasmota off --> http://192.168.1.xxx/cm?cmnd=Power%20off
 * Shelly on --> http://192.168.1.xxx/relay/0?turn=on
@@ -28,7 +28,7 @@ As soon as you have turn Temperature control on, you should be able to set the s
 ![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/76da7819-a4b9-49e0-829e-5c7280c6367f)
 
 
-Setting up Shelly
+### Setting up Shelly
 1). Acces the AP and set your Wifi data for SSID and password.
 
 2). When you able to control a lightbulb etc in Shelly App, then find the local IP address.
@@ -37,7 +37,7 @@ Setting up Shelly
 
 For more info -> https://kb.shelly.cloud/knowledge-base/shelly-plug-s
 
-Setting up Sonoff BASICR3 in DIY mode!
+### Setting up Sonoff (DIY mode)
 1). Ensure the Sonoff BASICR3 is having frimware 3.5 or above in the Ewelink App (Sonoff app).
 
 2). long pressing the pairing button for 7-8 seconds leads device to switch into Compatiable Pairing Mode (AP) which set the device as Access Point for the DIY mode.
