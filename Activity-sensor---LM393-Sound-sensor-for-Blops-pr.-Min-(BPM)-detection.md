@@ -5,11 +5,13 @@ For Blops pr min detection (BPM) you can use LM393 Sound sensor as below to get 
 
 ![buidling-sensor](https://github.com/kbaggen/SPINDELMATE/assets/16992918/4ae8565d-bd50-45a8-be51-75e141c6b2e2)
 
-Diagram for Buidling (esp-wroom-32 devkit v1): 
+
+<b>Diagram for Buidling (esp-wroom-32 devkit v1): </b>
 ![diagram2_esp32](https://github.com/kbaggen/SPINDELMATE/assets/16992918/7ee4d12a-142b-4f0a-ab22-ea2daccbd36c)
 
-Even it might not be widely needed for Wemos ESP32 D1 mini, where  most people would likely solder a MPU6050, it is possible to add LM939 Sound Sensor at (3v3, pin05 and pin23):
 
-![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/8c339eb5-9b15-43bd-81ff-a61424eab5eb)
+Even it might not be widely needed for Wemos ESP32 D1 mini, where  most people would likely solder a MPU6050, it is possible to add LM939 Sound Sensor at (3v3, pin05 and pin23):
+![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/b29b4fed-ae4b-4857-87f4-aa4a30a459e0)
+
 
 
