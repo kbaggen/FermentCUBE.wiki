@@ -4,7 +4,7 @@ ESP32 Devkit v1 (is sold under various names), but you should go after one with 
 ![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/6b272c9a-6601-406c-ace9-fe0f0540d553)
 
 
-ESP D1 mini (is sold under various names)::
+ESP32 D1 mini (is sold under various names)::
 ![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/b4a60edb-436e-457d-8245-82e21e32bd1e)
 ![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/416bf52e-f3bb-414e-9a08-6127e84e3447)
 
