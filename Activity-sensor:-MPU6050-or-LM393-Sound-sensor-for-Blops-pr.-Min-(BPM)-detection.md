@@ -39,7 +39,7 @@ You control witch sensor to use in SPINDELMATE CLOUD.
 
 Please enter "1000" for Sound detection. For MPU6050 and hence vibration detrrection, please enter a number higher than 1, but please be aware this number also set the sensitivity of the MPU6050. From experiance and the used TicTax box a value of 4 is most suited, but you can adjust if you see to many or to little blops. For Sound Sensor the adjusment is done directly at the small potentiometer of the sensor. TURN OFF? To turn Blops detection off, please just enter "0". This will also remove the info/graph from the overwiev at various pages.
 
-### Alternative to MPU6050
-You can use a "Grove - IMU 9DOF v2.0" + connecting cable to replace the MPU6050, but this sensor is rather costly. You also need “GROVE – 4 PIN FEMALE JUMPER TO GROVE 4 PIN CONVERSION CABLE”.  The "Grove – IMU 9DOF v2.0" is costly at around 10 EUR/$, but for users not keen on soldering this is an option.
+### Alternative to MPU6050 (none-soldering)
+You can use a "Grove - IMU 9DOF v2.0" to replace the MPU6050 + a “GROVE – 4 PIN FEMALE JUMPER TO GROVE 4 PIN CONVERSION CABLE”.  The "Grove – IMU 9DOF v2.0" is costly at around 10 EUR/$, but for users not keen on soldering this is an option.
 ![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/7ffffc9c-8b56-4105-84b2-ca695b228f0c)
 
