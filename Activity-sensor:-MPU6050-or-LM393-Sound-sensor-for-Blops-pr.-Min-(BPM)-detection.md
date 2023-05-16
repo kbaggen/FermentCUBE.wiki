@@ -42,3 +42,8 @@ Please enter "1000" for Sound detection. For MPU6050 and hence vibration detrrec
 You can use a "Grove - IMU 9DOF v2.0" to replace the MPU6050 + a “GROVE – 4 PIN FEMALE JUMPER TO GROVE 4 PIN CONVERSION CABLE”.  The "Grove – IMU 9DOF v2.0" is costly at around 10 EUR/$, but for users not keen on soldering this is an option.
 ![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/7ffffc9c-8b56-4105-84b2-ca695b228f0c)
 
+
+### Outcome
+You graph overview will then eventually look like this:
+
+![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/904f0060-2355-4c72-b69c-af0b7c857d7f)
