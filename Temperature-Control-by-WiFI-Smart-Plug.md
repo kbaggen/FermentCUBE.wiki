@@ -31,7 +31,7 @@ As soon as you have turn Temperature control on, you should be able to set the s
 ### Setting up Shelly
 1). Acces the AP and set your Wifi data for SSID and password.
 
-2). When you able to control a lightbulb etc in Shelly App, then find the local IP address.
+2). When you able to control a lightbulb etc. in Shelly App (please see internet for guides on this), then find the local IP address.
 
 3). Enter IP address in SPINDELMATE CLOUD.
 
