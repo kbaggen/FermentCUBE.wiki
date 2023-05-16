@@ -1,7 +1,7 @@
 **To come version 1.5.0**
 
 ### MPU6050 sensor (vibration) for BPM
-If you wish you can solder a MPU6050 till the ESP32 to get a measument of the Blop pr. min (BPM) included in the dataset:
+If you wish you can solder a MPU6050 till the ESP32 to get a measument of the Blop pr. min (BPM) included in the dataset (this only goes for the 2 supported boards ---> https://github.com/kbaggen/SPINDELMATE/wiki/Supported-ESP32):
 
 ![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/1e85a4c2-f6fa-439b-bf38-f8429f4814b4)
 
