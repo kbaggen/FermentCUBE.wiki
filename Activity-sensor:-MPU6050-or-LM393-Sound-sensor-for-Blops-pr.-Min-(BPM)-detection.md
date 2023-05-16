@@ -31,4 +31,8 @@ Even it might not be widely needed for **Wemos ESP32 D1 mini**, where  most peop
 
 
 ### Selection/Sensitivity
+You control witch sensor to use in SPINDELMATE CLOUD.
+
+![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/cdda78a3-7661-413f-b05a-0c236f77ea1c)
+
 Please enter "1000" for Sound detection. For MPU6050 and hence vibration detrrection, please enter a number higher than 1, but please be aware this number also set the sensitivity of the MPU6050. From experiance and the used TicTax box a value of 4 is most suited, but you can adjust if you see to many or to little blops. For Sound Sensor the adjusment is done directly at the small potentiometer of the sensor. TURN OFF? To turn Blops detection off, please just enter "0". This will also remove the info/graph from the overwiev at various pages.
