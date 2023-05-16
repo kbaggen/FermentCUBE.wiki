@@ -46,4 +46,5 @@ You can use a "Grove - IMU 9DOF v2.0" to replace the MPU6050 + a “GROVE – 4 
 ### Outcome
 You graph overview will then eventually look like this:
 
-![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/904f0060-2355-4c72-b69c-af0b7c857d7f)
+![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/d5b62393-1d42-41b3-b306-7ead5cad95f9)
+
