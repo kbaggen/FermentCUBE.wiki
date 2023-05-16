@@ -1,7 +1,10 @@
 **To come version 1.5.0**
 
+
 ### MPU6050 sensor (vibration) for BPM
 If you wish you can solder a MPU6050 till the ESP32 to get a measument of the Blop pr. min (BPM) included in the dataset (this only goes for the 2 supported boards ---> https://github.com/kbaggen/SPINDELMATE/wiki/Supported-ESP32):
+
+https://www.youtube.com/watch?v=t9WtA4khS40
 
 ![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/1e85a4c2-f6fa-439b-bf38-f8429f4814b4)
 
@@ -19,7 +22,7 @@ For Blops pr min detection (BPM) you can also use LM393 Sound sensor as below to
 
 
 ### Diagrams for building
-**Diagram for Esp-wroom-32 devkit v1:**
+The most easiest version to build is the **"Esp-wroom-32 devkit v1"** where you need less soldering and can go for a solderfree version by the sound sensor. 
 ![diagram2_esp32](https://github.com/kbaggen/SPINDELMATE/assets/16992918/7ee4d12a-142b-4f0a-ab22-ea2daccbd36c)
 
 
@@ -36,3 +39,8 @@ You control witch sensor to use in SPINDELMATE CLOUD.
 ![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/cdda78a3-7661-413f-b05a-0c236f77ea1c)
 
 Please enter "1000" for Sound detection. For MPU6050 and hence vibration detrrection, please enter a number higher than 1, but please be aware this number also set the sensitivity of the MPU6050. From experiance and the used TicTax box a value of 4 is most suited, but you can adjust if you see to many or to little blops. For Sound Sensor the adjusment is done directly at the small potentiometer of the sensor. TURN OFF? To turn Blops detection off, please just enter "0". This will also remove the info/graph from the overwiev at various pages.
+
+### Alternative to MPU6050
+You can use a "Grove - IMU 9DOF v2.0" + connecting cable to replace the MPU6050, but this sensor is rather costly.
+![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/7ffffc9c-8b56-4105-84b2-ca695b228f0c)
+
