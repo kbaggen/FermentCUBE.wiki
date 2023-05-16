@@ -1,6 +1,7 @@
 To come version 1.5.0
 If you wish you can solder a MPU6050 till the ESP32 to get a measument of the Blop pr. min (BPM) included in the dataset:
-![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/c6f6ea56-c66f-4127-aebb-52d0362ccf5b)
+![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/7334f505-f613-4e91-a9b7-6a675a0353cd)
+
 
 
 
