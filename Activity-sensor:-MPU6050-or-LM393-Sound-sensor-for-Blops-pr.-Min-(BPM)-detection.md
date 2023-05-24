@@ -1,5 +1,5 @@
-**To come version 1.5.0**
-
+**From version 1.5.0**
+You can use two different sensors to track the release of CO2 from your airlock and hence get a measurement of the yeast activity. In SPINDELMATE ver 1.5 and onwards the code contains support for both a MPU6050 for vibration detection of the bubble release and also support for LM393 sound sensor. The MPU6050 needs some isolation against movements, and the LM393 sensor is prone to high sounds and also interference from a fridge/cooler.
 
 ### MPU6050 sensor (vibration) for BPM
 If you wish you can solder a MPU6050 till the ESP32 to get a measument of the Blop pr. min (BPM) included in the dataset (this only goes for the 2 supported boards ---> https://github.com/kbaggen/SPINDELMATE/wiki/Supported-ESP32):
