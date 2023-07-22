@@ -3,6 +3,7 @@ You can use two different sensors to track the release of CO2 from your airlock 
 
 ### MPU6050 sensor (vibration) for BPM
 If you wish you can solder a MPU6050 till the ESP32 Devkit1 to get a measument of the Blop pr. min (BPM) included in the dataset:
+
 ![image](https://github.com/kbaggen/SPINDELMATE/assets/16992918/b1dc80c0-93cb-4fba-b197-fa4504a61d01)
 
 
