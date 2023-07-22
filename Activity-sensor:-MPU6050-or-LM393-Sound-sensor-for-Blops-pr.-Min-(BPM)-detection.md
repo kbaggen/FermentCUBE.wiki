@@ -18,7 +18,7 @@ For Blops pr min detection (BPM) you can also use LM393 Sound sensor as below to
 
 
 ### Diagrams for building
-The most easiest version to build is the **"Esp-wroom-32 devkit v1"** where you need less soldering and can go for a solderfree version by the sound sensor. 
+
 ![diagram2_esp32](https://github.com/kbaggen/SPINDELMATE/assets/16992918/7ee4d12a-142b-4f0a-ab22-ea2daccbd36c)
 
 
