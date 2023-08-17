@@ -1,4 +1,6 @@
-SPINDELMATE and SPINDELMATE CLOUD can control Wifi SMart Plug for temperature control of your fermentation vessel. We support Shelly plug, Tasmota plug and then Sonoff of those there can be set "in DIY mode". Hence, you can control your heating agent and/or cooling system from SPINDELMATE CLOUD away from home.
+SPINDELMATE and SPINDELMATE CLOUD can control Wifi SMart Plug for temperature control of your fermentation vessel. You can use Shelly plug and Tasmota Plug for heating and/or cooling (Sonoff DIY is also supported, but at present time not really avaivble). 
+
+Hence, you can control your heating agent and/or cooling system from SPINDELMATE CLOUD away from home.
 
 Currently we propose you buy "Athom - Tasmota Plug" as they is avaivble, very easy to set up (e.g. find IP adress) and shiped all over the globe. All plugs need to be on same local network as the logger and hence, the logger will trigger the plug by http command over the local network. The plug will be turned on for the "cycle" time you use for the logger + 60 secs and automatically turned off thereafter.
 
