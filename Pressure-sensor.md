@@ -1,42 +1,38 @@
-<head></head><h2 dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Building the pressure sensor</h2><p dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">The pressure sensor is optional. It measures the pressure in the fermenter, for example when you ferment under pressure, and the logger sends it to Brewfather as PSI.</p><h3 dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Parts</h3><p dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><strong>Pressure sensor</strong><span class="Apple-converted-space"> </span>(choose one):</p><div dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">
-Sensor | Baseline volt | PSI factor
--- | -- | --
-DC 5V, G1/4, 0–1.2 MPa / 174 PSI | 0.72 | 27
-TDC5, G1/4, 5V, 0–0.5 MPa / 72 PSI | 0.68 | 11
-
-</div><p dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Enter the two values under<span class="Apple-converted-space"> </span><strong>Pressure sensor</strong><span class="Apple-converted-space"> </span>on the settings page (<em>Baseline volt</em><span class="Apple-converted-space"> </span>and<span class="Apple-converted-space"> </span><em>PSI factor</em>).</p><p dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><strong>Tubing and fittings</strong><span class="Apple-converted-space"> </span>(choose the 8 mm or the 6.5 mm build):</p><ul dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><li><strong>8 mm tubing:</strong><ul dir="ltr"><li><a href="https://www.aliexpress.com/item/1005002318054453.html">Plastic joiner, 8 mm (5/16") OD x 6 mm ID x 50 mm long</a></li><li><a href="https://www.aliexpress.com/item/4000957267998.html">Connector hose fitting,<span class="Apple-converted-space"> </span><strong>PCF8-02</strong></a><span class="Apple-converted-space"> </span>(it must be exactly PCF8-02)</li></ul></li><li><strong>6.5 mm tubing:</strong><ul dir="ltr"><li>A 6.5 mm tube. Most reverse osmosis water tubing fits, and so do the tubes from KegLand plastic OXYBAR kegs.</li><li><a href="https://www.aliexpress.com/item/4000957267998.html">Connector hose fitting,<span class="Apple-converted-space"> </span><strong>PCF6-02</strong></a><span class="Apple-converted-space"> </span>(it must be exactly PCF6-02)</li></ul></li></ul><p dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><strong>Also needed</strong>, for either build:</p><ul dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><li>A Duotight T-junction (6.5 mm or 8 mm, to match your tubing).</li><li>A Duotight CO2 regulator (6.5 mm or 8 mm, to match your tubing).</li><li>Teflon tape.</li></ul><h3 dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Assembly</h3><p dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">The assembly is straightforward. Tighten everything securely, and use Teflon tape on the threads to help seal them.</p><blockquote dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><p dir="ltr"><strong>Note:</strong><span class="Apple-converted-space"> </span>the pressure sensor needs a<span class="Apple-converted-space"> </span><strong>5 V</strong><span class="Apple-converted-space"> </span>power supply to measure correctly. Do not power it from 3.3 V.</p></blockquote><ul dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><li><strong>8 mm tubing:</strong><span class="Apple-converted-space"> </span>the solenoid valve needs a "6.5 mm to 8 mm connector". A plastic joiner fits the PCF8-02 connector well.</li><li><strong>6.5 mm tubing:</strong><span class="Apple-converted-space"> </span>use 6.35 mm tubing instead if you prefer. The tubes from most reverse osmosis systems, or from KegLand plastic OXYBAR kegs, fit the PCF6-02 connector quite well.</li></ul>Building the pressure sensor
+## Building the pressure sensor
 
 The pressure sensor is optional. It measures the pressure in the fermenter, for example when you ferment under pressure, and the logger sends it to Brewfather as PSI.
 
-Parts
+### Parts
 
-Pressure sensor (choose one):
+**Pressure sensor** (choose one):
 
-Sensor	Baseline volt	PSI factor
-[DC 5V, G1/4, 0–1.2 MPa / 174 PSI](https://www.aliexpress.com/item/33024503463.html)	0.72	27
-[TDC5, G1/4, 5V, 0–0.5 MPa / 72 PSI](https://www.aliexpress.com/item/1005005510454084.html)	0.68	11
+| Sensor | Baseline volt | PSI factor |
+|---|---|---|
+| [DC 5V, G1/4, 0–1.2 MPa / 174 PSI](https://www.aliexpress.com/item/33024503463.html) | 0.72 | 27 |
+| [TDC5, G1/4, 5V, 0–0.5 MPa / 72 PSI](https://www.aliexpress.com/item/1005005510454084.html) | 0.68 | 11 |
 
-Enter the two values under Pressure sensor on the settings page (Baseline volt and PSI factor).
+Enter the two values under **Pressure sensor** on the settings page (*Baseline volt* and *PSI factor*).
 
-Tubing and fittings (choose the 8 mm or the 6.5 mm build):
+**Tubing and fittings** (choose the 8 mm or the 6.5 mm build):
 
-8 mm tubing:
-[Plastic joiner, 8 mm (5/16") OD x 6 mm ID x 50 mm long](https://www.aliexpress.com/item/1005002318054453.html)
-[Connector hose fitting, PCF8-02](https://www.aliexpress.com/item/4000957267998.html) (it must be exactly PCF8-02)
-6.5 mm tubing:
-A 6.5 mm tube. Most reverse osmosis water tubing fits, and so do the tubes from KegLand plastic OXYBAR kegs.
-[Connector hose fitting, PCF6-02](https://www.aliexpress.com/item/4000957267998.html) (it must be exactly PCF6-02)
+- **8 mm tubing:**
+  - [Plastic joiner, 8 mm (5/16") OD x 6 mm ID x 50 mm long](https://www.aliexpress.com/item/1005002318054453.html)
+  - [Connector hose fitting, **PCF8-02**](https://www.aliexpress.com/item/4000957267998.html) (it must be exactly PCF8-02)
+- **6.5 mm tubing:**
+  - A 6.5 mm tube. Most reverse osmosis water tubing fits, and so do the tubes from KegLand plastic OXYBAR kegs.
+  - [Connector hose fitting, **PCF6-02**](https://www.aliexpress.com/item/4000957267998.html) (it must be exactly PCF6-02)
 
-Also needed, for either build:
+**Also needed**, for either build:
 
-A Duotight T-junction (6.5 mm or 8 mm, to match your tubing).
-A Duotight CO2 regulator (6.5 mm or 8 mm, to match your tubing).
-Teflon tape.
-Assembly
+- A Duotight T-junction (6.5 mm or 8 mm, to match your tubing).
+- A Duotight CO2 regulator (6.5 mm or 8 mm, to match your tubing).
+- Teflon tape.
+
+### Assembly
 
 The assembly is straightforward. Tighten everything securely, and use Teflon tape on the threads to help seal them.
 
-Note: the pressure sensor needs a 5 V power supply to measure correctly. Do not power it from 3.3 V.
+> **Note:** the pressure sensor needs a **5 V** power supply to measure correctly. Do not power it from 3.3 V.
 
-8 mm tubing: the solenoid valve needs a "6.5 mm to 8 mm connector". A plastic joiner fits the PCF8-02 connector well.
-6.5 mm tubing: use 6.35 mm tubing instead if you prefer. The tubes from most reverse osmosis systems, or from KegLand plastic OXYBAR kegs, fit the PCF6-02 connector quite well.
+- **8 mm tubing:** the solenoid valve needs a "6.5 mm to 8 mm connector". A plastic joiner fits the PCF8-02 connector well.
+- **6.5 mm tubing:** use 6.35 mm tubing instead if you prefer. The tubes from most reverse osmosis systems, or from KegLand plastic OXYBAR kegs, fit the PCF6-02 connector quite well.
