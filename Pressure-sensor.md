@@ -38,4 +38,5 @@ The assembly is straightforward. Tighten everything securely, and use Teflon tap
 - **6.5 mm tubing:** use 6.35 mm tubing instead if you prefer. The tubes from most reverse osmosis systems, or from KegLand plastic OXYBAR kegs, fit the PCF6-02 connector quite well.
 
 
+<img width="3213" height="2349" alt="image" src="https://github.com/user-attachments/assets/2398d44d-5567-4123-a6b2-990ed7d95e14" />
 
