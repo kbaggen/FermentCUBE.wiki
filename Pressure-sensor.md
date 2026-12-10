@@ -36,3 +36,6 @@ The assembly is straightforward. Tighten everything securely, and use Teflon tap
 
 - **8 mm tubing:** the solenoid valve needs a "6.5 mm to 8 mm connector". A plastic joiner fits the PCF8-02 connector well.
 - **6.5 mm tubing:** use 6.35 mm tubing instead if you prefer. The tubes from most reverse osmosis systems, or from KegLand plastic OXYBAR kegs, fit the PCF6-02 connector quite well.
+
+<img width="2521" height="1918" alt="image" src="https://github.com/user-attachments/assets/f709639c-6f6b-492a-b567-17bc56d9bcee" />
+
