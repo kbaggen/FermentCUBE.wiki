@@ -28,14 +28,11 @@ Enter the two values under **Pressure sensor** on the settings page (*Baseline v
 - A Duotight CO2 regulator (6.5 mm or 8 mm, to match your tubing).
 - Teflon tape.
 
-### Assembly
 
 The assembly is straightforward. Tighten everything securely, and use Teflon tape on the threads to help seal them.
 
-> **Note:** the pressure sensor needs a **5 V** power supply to measure correctly. Do not power it from 3.3 V.
+> **Note:** the pressure sensor needs a **5 V** power supply to measure correctly. Do not power it from 3.3 V. It should not be used with higher than 35 PSI.
 
-- **8 mm tubing:** the solenoid valve needs a "6.5 mm to 8 mm connector". A plastic joiner fits the PCF8-02 connector well.
-- **6.5 mm tubing:** use 6.35 mm tubing instead if you prefer. The tubes from most reverse osmosis systems, or from KegLand plastic OXYBAR kegs, fit the PCF6-02 connector quite well.
 
 <img width="803" height="587" alt="image" src="https://github.com/user-attachments/assets/a89a16dc-0339-49ff-8bfe-d4da3c47ec04" />
 
