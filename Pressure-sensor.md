@@ -29,7 +29,7 @@ Enter the two values under **Pressure sensor** on the settings page (*Baseline v
 - Teflon tape.
 
 
-The assembly is straightforward. Tighten everything securely, and use Teflon tape on the threads to help seal them.
+The assembly is straightforward. Tighten everything securely, and use Teflon tape on the threads to help seal them. Add it till you pins, I use a grove connector and use the Port on G2.
 
 > **Note:** the pressure sensor needs a **5 V** power supply to measure correctly. Do not power it from 3.3 V. It should not be used with higher than 35 PSI.
 
